@@ -1,0 +1,750 @@
+{
+  "profile": {
+    "height_cm": 178,
+    "weight_kg": 86,
+    "age": 22,
+    "sex": "male",
+    "activity": "moderate",
+    "goal": "похудение",
+    "preferences": {}
+  },
+  "preferences": {
+    "meals_per_day": 3,
+    "avoid_tags": [
+      "dairy"
+    ]
+  },
+  "bmi": 27.14,
+  "calorie_targets": {
+    "bmr": 1868.0,
+    "tdee": 2895.0,
+    "target_kcal": 2460.0
+  },
+  "macro_targets": {
+    "p": 155.0,
+    "f": 68.0,
+    "c": 306.0
+  },
+  "week_menu": {
+    "day1": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "oatmeal_berries",
+        "name": "Овсянка с ягодами",
+        "portion_multiplier": 1.3,
+        "totals": {
+          "kcal": 557.0,
+          "p": 22.0,
+          "f": 15.5,
+          "c": 85.5
+        },
+        "ingredients": [
+          {
+            "name": "овсяные хлопья",
+            "unit": "g",
+            "qty": 77.7
+          },
+          {
+            "name": "молоко/растительное молоко",
+            "unit": "ml",
+            "qty": 259.1
+          },
+          {
+            "name": "ягоды",
+            "unit": "g",
+            "qty": 129.5
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "lentil_soup",
+        "name": "Чечевичный суп",
+        "portion_multiplier": 1.5,
+        "totals": {
+          "kcal": 780.0,
+          "p": 42.0,
+          "f": 18.0,
+          "c": 117.0
+        },
+        "ingredients": [
+          {
+            "name": "чечевица (варёная)",
+            "unit": "g",
+            "qty": 375.0
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 375.0
+          },
+          {
+            "name": "оливковое масло",
+            "unit": "tsp",
+            "qty": 1.5
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "tofu_stirfry",
+        "name": "Тофу-стирфрай с овощами и лапшой",
+        "portion_multiplier": 1.31,
+        "totals": {
+          "kcal": 892.0,
+          "p": 44.6,
+          "f": 28.9,
+          "c": 112.8
+        },
+        "ingredients": [
+          {
+            "name": "тофу",
+            "unit": "g",
+            "qty": 262.4
+          },
+          {
+            "name": "лапша (готовая)",
+            "unit": "g",
+            "qty": 288.6
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 327.9
+          },
+          {
+            "name": "соевый соус",
+            "unit": "tbsp",
+            "qty": 1.3
+          }
+        ]
+      }
+    ],
+    "day2": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "eggs_toast",
+        "name": "Яйца + тост + овощи",
+        "portion_multiplier": 1.25,
+        "totals": {
+          "kcal": 650.0,
+          "p": 35.0,
+          "f": 27.5,
+          "c": 60.0
+        },
+        "ingredients": [
+          {
+            "name": "яйца",
+            "unit": "pcs",
+            "qty": 2.5
+          },
+          {
+            "name": "хлеб цельнозерновой",
+            "unit": "slice",
+            "qty": 2.5
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 250.0
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "veggie_bean_chili",
+        "name": "Овощное чили с фасолью",
+        "portion_multiplier": 1.63,
+        "totals": {
+          "kcal": 911.0,
+          "p": 39.0,
+          "f": 16.3,
+          "c": 149.7
+        },
+        "ingredients": [
+          {
+            "name": "фасоль (варёная)",
+            "unit": "g",
+            "qty": 357.9
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 406.7
+          },
+          {
+            "name": "томатный соус",
+            "unit": "g",
+            "qty": 195.2
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "lentil_soup",
+        "name": "Чечевичный суп",
+        "portion_multiplier": 2.0,
+        "totals": {
+          "kcal": 1041.0,
+          "p": 56.1,
+          "f": 24.0,
+          "c": 156.2
+        },
+        "ingredients": [
+          {
+            "name": "чечевица (варёная)",
+            "unit": "g",
+            "qty": 500.5
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 500.5
+          },
+          {
+            "name": "оливковое масло",
+            "unit": "tsp",
+            "qty": 2.0
+          }
+        ]
+      }
+    ],
+    "day3": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "avocado_toast_egg",
+        "name": "Тост с авокадо и яйцом",
+        "portion_multiplier": 1.4,
+        "totals": {
+          "kcal": 588.0,
+          "p": 22.4,
+          "f": 35.0,
+          "c": 47.6
+        },
+        "ingredients": [
+          {
+            "name": "хлеб цельнозерновой",
+            "unit": "slice",
+            "qty": 2.8
+          },
+          {
+            "name": "авокадо",
+            "unit": "g",
+            "qty": 98.0
+          },
+          {
+            "name": "яйца",
+            "unit": "pcs",
+            "qty": 1.4
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "tofu_stirfry",
+        "name": "Тофу-стирфрай с овощами и лапшой",
+        "portion_multiplier": 1.21,
+        "totals": {
+          "kcal": 824.0,
+          "p": 41.2,
+          "f": 26.7,
+          "c": 104.2
+        },
+        "ingredients": [
+          {
+            "name": "тофу",
+            "unit": "g",
+            "qty": 242.4
+          },
+          {
+            "name": "лапша (готовая)",
+            "unit": "g",
+            "qty": 266.6
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 302.9
+          },
+          {
+            "name": "соевый соус",
+            "unit": "tbsp",
+            "qty": 1.2
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "veggie_bean_chili",
+        "name": "Овощное чили с фасолью",
+        "portion_multiplier": 1.68,
+        "totals": {
+          "kcal": 942.0,
+          "p": 40.4,
+          "f": 16.8,
+          "c": 154.8
+        },
+        "ingredients": [
+          {
+            "name": "фасоль (варёная)",
+            "unit": "g",
+            "qty": 370.1
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 420.5
+          },
+          {
+            "name": "томатный соус",
+            "unit": "g",
+            "qty": 201.9
+          }
+        ]
+      }
+    ],
+    "day4": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "oatmeal_berries",
+        "name": "Овсянка с ягодами",
+        "portion_multiplier": 1.58,
+        "totals": {
+          "kcal": 681.0,
+          "p": 26.9,
+          "f": 19.0,
+          "c": 104.5
+        },
+        "ingredients": [
+          {
+            "name": "овсяные хлопья",
+            "unit": "g",
+            "qty": 95.0
+          },
+          {
+            "name": "молоко/растительное молоко",
+            "unit": "ml",
+            "qty": 316.7
+          },
+          {
+            "name": "ягоды",
+            "unit": "g",
+            "qty": 158.4
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "lentil_soup",
+        "name": "Чечевичный суп",
+        "portion_multiplier": 1.83,
+        "totals": {
+          "kcal": 954.0,
+          "p": 51.4,
+          "f": 22.0,
+          "c": 143.1
+        },
+        "ingredients": [
+          {
+            "name": "чечевица (варёная)",
+            "unit": "g",
+            "qty": 458.7
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 458.7
+          },
+          {
+            "name": "оливковое масло",
+            "unit": "tsp",
+            "qty": 1.8
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "tofu_stirfry",
+        "name": "Тофу-стирфрай с овощами и лапшой",
+        "portion_multiplier": 1.6,
+        "totals": {
+          "kcal": 1090.0,
+          "p": 54.5,
+          "f": 35.3,
+          "c": 137.9
+        },
+        "ingredients": [
+          {
+            "name": "тофу",
+            "unit": "g",
+            "qty": 320.6
+          },
+          {
+            "name": "лапша (готовая)",
+            "unit": "g",
+            "qty": 352.6
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 400.7
+          },
+          {
+            "name": "соевый соус",
+            "unit": "tbsp",
+            "qty": 1.6
+          }
+        ]
+      }
+    ],
+    "day5": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "eggs_toast",
+        "name": "Яйца + тост + овощи",
+        "portion_multiplier": 1.07,
+        "totals": {
+          "kcal": 557.0,
+          "p": 30.0,
+          "f": 23.6,
+          "c": 51.4
+        },
+        "ingredients": [
+          {
+            "name": "яйца",
+            "unit": "pcs",
+            "qty": 2.1
+          },
+          {
+            "name": "хлеб цельнозерновой",
+            "unit": "slice",
+            "qty": 2.1
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 214.2
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "veggie_bean_chili",
+        "name": "Овощное чили с фасолью",
+        "portion_multiplier": 1.39,
+        "totals": {
+          "kcal": 780.0,
+          "p": 33.4,
+          "f": 13.9,
+          "c": 128.1
+        },
+        "ingredients": [
+          {
+            "name": "фасоль (варёная)",
+            "unit": "g",
+            "qty": 306.4
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 348.2
+          },
+          {
+            "name": "томатный соус",
+            "unit": "g",
+            "qty": 167.1
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "lentil_soup",
+        "name": "Чечевичный суп",
+        "portion_multiplier": 1.72,
+        "totals": {
+          "kcal": 892.0,
+          "p": 48.0,
+          "f": 20.6,
+          "c": 133.8
+        },
+        "ingredients": [
+          {
+            "name": "чечевица (варёная)",
+            "unit": "g",
+            "qty": 428.8
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 428.8
+          },
+          {
+            "name": "оливковое масло",
+            "unit": "tsp",
+            "qty": 1.7
+          }
+        ]
+      }
+    ],
+    "day6": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "avocado_toast_egg",
+        "name": "Тост с авокадо и яйцом",
+        "portion_multiplier": 1.55,
+        "totals": {
+          "kcal": 650.0,
+          "p": 24.8,
+          "f": 38.7,
+          "c": 52.6
+        },
+        "ingredients": [
+          {
+            "name": "хлеб цельнозерновой",
+            "unit": "slice",
+            "qty": 3.1
+          },
+          {
+            "name": "авокадо",
+            "unit": "g",
+            "qty": 108.3
+          },
+          {
+            "name": "яйца",
+            "unit": "pcs",
+            "qty": 1.5
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "tofu_stirfry",
+        "name": "Тофу-стирфрай с овощами и лапшой",
+        "portion_multiplier": 1.34,
+        "totals": {
+          "kcal": 911.0,
+          "p": 45.5,
+          "f": 29.5,
+          "c": 115.2
+        },
+        "ingredients": [
+          {
+            "name": "тофу",
+            "unit": "g",
+            "qty": 267.9
+          },
+          {
+            "name": "лапша (готовая)",
+            "unit": "g",
+            "qty": 294.7
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 334.9
+          },
+          {
+            "name": "соевый соус",
+            "unit": "tbsp",
+            "qty": 1.3
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "lentil_soup",
+        "name": "Чечевичный суп",
+        "portion_multiplier": 2.0,
+        "totals": {
+          "kcal": 1041.0,
+          "p": 56.1,
+          "f": 24.0,
+          "c": 156.2
+        },
+        "ingredients": [
+          {
+            "name": "чечевица (варёная)",
+            "unit": "g",
+            "qty": 500.5
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 500.5
+          },
+          {
+            "name": "оливковое масло",
+            "unit": "tsp",
+            "qty": 2.0
+          }
+        ]
+      }
+    ],
+    "day7": [
+      {
+        "meal": "breakfast",
+        "recipe_id": "oatmeal_berries",
+        "name": "Овсянка с ягодами",
+        "portion_multiplier": 1.44,
+        "totals": {
+          "kcal": 619.0,
+          "p": 24.5,
+          "f": 17.3,
+          "c": 95.0
+        },
+        "ingredients": [
+          {
+            "name": "овсяные хлопья",
+            "unit": "g",
+            "qty": 86.4
+          },
+          {
+            "name": "молоко/растительное молоко",
+            "unit": "ml",
+            "qty": 287.9
+          },
+          {
+            "name": "ягоды",
+            "unit": "g",
+            "qty": 144.0
+          }
+        ]
+      },
+      {
+        "meal": "lunch",
+        "recipe_id": "veggie_bean_chili",
+        "name": "Овощное чили с фасолью",
+        "portion_multiplier": 1.55,
+        "totals": {
+          "kcal": 867.0,
+          "p": 37.2,
+          "f": 15.5,
+          "c": 142.4
+        },
+        "ingredients": [
+          {
+            "name": "фасоль (варёная)",
+            "unit": "g",
+            "qty": 340.6
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 387.1
+          },
+          {
+            "name": "томатный соус",
+            "unit": "g",
+            "qty": 185.8
+          }
+        ]
+      },
+      {
+        "meal": "dinner",
+        "recipe_id": "tofu_stirfry",
+        "name": "Тофу-стирфрай с овощами и лапшой",
+        "portion_multiplier": 1.46,
+        "totals": {
+          "kcal": 991.0,
+          "p": 49.5,
+          "f": 32.1,
+          "c": 125.3
+        },
+        "ingredients": [
+          {
+            "name": "тофу",
+            "unit": "g",
+            "qty": 291.5
+          },
+          {
+            "name": "лапша (готовая)",
+            "unit": "g",
+            "qty": 320.6
+          },
+          {
+            "name": "овощи",
+            "unit": "g",
+            "qty": 364.3
+          },
+          {
+            "name": "соевый соус",
+            "unit": "tbsp",
+            "qty": 1.5
+          }
+        ]
+      }
+    ]
+  },
+  "shopping_list": [
+    {
+      "name": "авокадо",
+      "unit": "g",
+      "qty": 206.3
+    },
+    {
+      "name": "лапша (готовая)",
+      "unit": "g",
+      "qty": 1523.1
+    },
+    {
+      "name": "молоко/растительное молоко",
+      "unit": "ml",
+      "qty": 863.7
+    },
+    {
+      "name": "овощи",
+      "unit": "g",
+      "qty": 6020.9
+    },
+    {
+      "name": "овсяные хлопья",
+      "unit": "g",
+      "qty": 259.1
+    },
+    {
+      "name": "оливковое масло",
+      "unit": "tsp",
+      "qty": 9.0
+    },
+    {
+      "name": "соевый соус",
+      "unit": "tbsp",
+      "qty": 6.9
+    },
+    {
+      "name": "томатный соус",
+      "unit": "g",
+      "qty": 750.0
+    },
+    {
+      "name": "тофу",
+      "unit": "g",
+      "qty": 1384.8
+    },
+    {
+      "name": "фасоль (варёная)",
+      "unit": "g",
+      "qty": 1375.0
+    },
+    {
+      "name": "хлеб цельнозерновой",
+      "unit": "slice",
+      "qty": 10.5
+    },
+    {
+      "name": "чечевица (варёная)",
+      "unit": "g",
+      "qty": 2263.5
+    },
+    {
+      "name": "ягоды",
+      "unit": "g",
+      "qty": 431.9
+    },
+    {
+      "name": "яйца",
+      "unit": "pcs",
+      "qty": 7.5
+    }
+  ]
+}

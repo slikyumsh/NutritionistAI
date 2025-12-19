@@ -1,0 +1,180 @@
+[
+  {
+    "id": "oatmeal_berries",
+    "name": "Овсянка с ягодами",
+    "tags": ["breakfast", "vegetarian"],
+    "ingredients": [
+      { "name": "овсяные хлопья", "unit": "g", "qty": 60 },
+      { "name": "молоко/растительное молоко", "unit": "ml", "qty": 200 },
+      { "name": "ягоды", "unit": "g", "qty": 100 }
+    ],
+    "base_serving": { "kcal": 430, "p": 17, "f": 12, "c": 66 }
+  },
+  {
+    "id": "eggs_toast",
+    "name": "Яйца + тост + овощи",
+    "tags": ["breakfast"],
+    "ingredients": [
+      { "name": "яйца", "unit": "pcs", "qty": 2 },
+      { "name": "хлеб цельнозерновой", "unit": "slice", "qty": 2 },
+      { "name": "овощи", "unit": "g", "qty": 200 }
+    ],
+    "base_serving": { "kcal": 520, "p": 28, "f": 22, "c": 48 }
+  },
+  {
+    "id": "cottage_cheese_fruit",
+    "name": "Творог с фруктами и орехами",
+    "tags": ["breakfast", "dairy"],
+    "ingredients": [
+      { "name": "творог 5%", "unit": "g", "qty": 200 },
+      { "name": "фрукты (яблоко/груша/ягоды)", "unit": "g", "qty": 120 },
+      { "name": "орехи", "unit": "g", "qty": 20 }
+    ],
+    "base_serving": { "kcal": 430, "p": 30, "f": 16, "c": 38 }
+  },
+  {
+    "id": "avocado_toast_egg",
+    "name": "Тост с авокадо и яйцом",
+    "tags": ["breakfast"],
+    "ingredients": [
+      { "name": "хлеб цельнозерновой", "unit": "slice", "qty": 2 },
+      { "name": "авокадо", "unit": "g", "qty": 70 },
+      { "name": "яйца", "unit": "pcs", "qty": 1 }
+    ],
+    "base_serving": { "kcal": 420, "p": 16, "f": 25, "c": 34 }
+  },
+  {
+    "id": "chicken_rice_bowl",
+    "name": "Курица + рис + овощи",
+    "tags": ["lunch", "dinner", "high_protein"],
+    "ingredients": [
+      { "name": "куриная грудка", "unit": "g", "qty": 160 },
+      { "name": "рис (готовый)", "unit": "g", "qty": 220 },
+      { "name": "овощи", "unit": "g", "qty": 200 },
+      { "name": "оливковое масло", "unit": "tsp", "qty": 2 }
+    ],
+    "base_serving": { "kcal": 690, "p": 55, "f": 18, "c": 78 }
+  },
+  {
+    "id": "beef_buckwheat",
+    "name": "Говядина + гречка + овощи",
+    "tags": ["lunch", "dinner", "high_protein"],
+    "ingredients": [
+      { "name": "говядина", "unit": "g", "qty": 160 },
+      { "name": "гречка (готовая)", "unit": "g", "qty": 220 },
+      { "name": "овощи", "unit": "g", "qty": 200 }
+    ],
+    "base_serving": { "kcal": 720, "p": 52, "f": 22, "c": 78 }
+  },
+  {
+    "id": "turkey_pasta",
+    "name": "Паста с индейкой и томатным соусом",
+    "tags": ["lunch", "dinner", "high_protein"],
+    "ingredients": [
+      { "name": "паста (готовая)", "unit": "g", "qty": 260 },
+      { "name": "филе индейки", "unit": "g", "qty": 140 },
+      { "name": "томатный соус", "unit": "g", "qty": 120 }
+    ],
+    "base_serving": { "kcal": 650, "p": 45, "f": 14, "c": 90 }
+  },
+  {
+    "id": "lentil_soup",
+    "name": "Чечевичный суп",
+    "tags": ["lunch", "dinner", "vegetarian"],
+    "ingredients": [
+      { "name": "чечевица (варёная)", "unit": "g", "qty": 250 },
+      { "name": "овощи", "unit": "g", "qty": 250 },
+      { "name": "оливковое масло", "unit": "tsp", "qty": 1 }
+    ],
+    "base_serving": { "kcal": 520, "p": 28, "f": 12, "c": 78 }
+  },
+  {
+    "id": "tofu_stirfry",
+    "name": "Тофу-стирфрай с овощами и лапшой",
+    "tags": ["lunch", "dinner", "vegetarian"],
+    "ingredients": [
+      { "name": "тофу", "unit": "g", "qty": 200 },
+      { "name": "лапша (готовая)", "unit": "g", "qty": 220 },
+      { "name": "овощи", "unit": "g", "qty": 250 },
+      { "name": "соевый соус", "unit": "tbsp", "qty": 1 }
+    ],
+    "base_serving": { "kcal": 680, "p": 34, "f": 22, "c": 86 }
+  },
+  {
+    "id": "veggie_bean_chili",
+    "name": "Овощное чили с фасолью",
+    "tags": ["lunch", "dinner", "vegetarian"],
+    "ingredients": [
+      { "name": "фасоль (варёная)", "unit": "g", "qty": 220 },
+      { "name": "овощи", "unit": "g", "qty": 250 },
+      { "name": "томатный соус", "unit": "g", "qty": 120 }
+    ],
+    "base_serving": { "kcal": 560, "p": 24, "f": 10, "c": 92 }
+  },
+  {
+    "id": "salmon_quinoa",
+    "name": "Лосось с киноа и овощами",
+    "tags": ["lunch", "dinner", "fish"],
+    "ingredients": [
+      { "name": "лосось", "unit": "g", "qty": 150 },
+      { "name": "киноа (готовая)", "unit": "g", "qty": 200 },
+      { "name": "овощи", "unit": "g", "qty": 200 }
+    ],
+    "base_serving": { "kcal": 680, "p": 42, "f": 30, "c": 54 }
+  },
+  {
+    "id": "baked_fish_potato",
+    "name": "Запечённая рыба с картофелем",
+    "tags": ["lunch", "dinner", "fish"],
+    "ingredients": [
+      { "name": "филе белой рыбы", "unit": "g", "qty": 160 },
+      { "name": "картофель", "unit": "g", "qty": 220 },
+      { "name": "овощи", "unit": "g", "qty": 200 }
+    ],
+    "base_serving": { "kcal": 610, "p": 40, "f": 16, "c": 74 }
+  },
+  {
+    "id": "greek_salad_feta",
+    "name": "Салат греческий",
+    "tags": ["lunch", "dinner", "vegetarian", "dairy"],
+    "ingredients": [
+      { "name": "овощи", "unit": "g", "qty": 350 },
+      { "name": "фета", "unit": "g", "qty": 60 },
+      { "name": "оливки", "unit": "g", "qty": 30 },
+      { "name": "оливковое масло", "unit": "tsp", "qty": 2 }
+    ],
+    "base_serving": { "kcal": 520, "p": 18, "f": 40, "c": 22 }
+  },
+  {
+    "id": "greek_yogurt_nuts",
+    "name": "Греческий йогурт с орехами и мёдом",
+    "tags": ["snack", "dairy"],
+    "ingredients": [
+      { "name": "греческий йогурт", "unit": "g", "qty": 200 },
+      { "name": "орехи", "unit": "g", "qty": 20 },
+      { "name": "мёд", "unit": "g", "qty": 10 }
+    ],
+    "base_serving": { "kcal": 300, "p": 18, "f": 14, "c": 26 }
+  },
+  {
+    "id": "hummus_veggies",
+    "name": "Хумус с овощными палочками",
+    "tags": ["snack", "vegetarian"],
+    "ingredients": [
+      { "name": "хумус", "unit": "g", "qty": 80 },
+      { "name": "овощи (морковь/огурец/сельдерей)", "unit": "g", "qty": 150 }
+    ],
+    "base_serving": { "kcal": 260, "p": 9, "f": 14, "c": 23 }
+  },
+  {
+    "id": "protein_smoothie",
+    "name": "Протеиновый смузи (молочный)",
+    "tags": ["snack", "dairy"],
+    "ingredients": [
+      { "name": "молоко", "unit": "ml", "qty": 250 },
+      { "name": "протеиновый порошок", "unit": "g", "qty": 30 },
+      { "name": "банан", "unit": "g", "qty": 80 }
+    ],
+    "base_serving": { "kcal": 320, "p": 30, "f": 6, "c": 36 }
+  }
+]

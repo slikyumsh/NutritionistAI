@@ -1,0 +1,13 @@
+graph TD
+    START --> router
+    macros -->|cond| format
+    macros -->|cond| shopping
+    menu --> macros
+    profile -->|cond| format
+    profile -->|cond| menu
+    router -->|cond| format
+    router -->|cond| menu
+    router -->|cond| profile
+    router -->|cond| shopping
+    shopping --> format
+    format --> END
